@@ -1,0 +1,8 @@
+Combine multiple email services into a single bot
+
+Integrate 12+ temporary email services, adding a 'service' column to the database and updating the `MegaEmailClient` class to manage multiple providers.
+
+Replit-Commit-Author: Agent
+Replit-Commit-Session-Id: e7eacb53-461c-4511-be27-8ad282065e42
+Replit-Commit-Checkpoint-Type: full_checkpoint
+Replit-Commit-Event-Id: 46f75ccd-813e-4b25-be07-ea1f8586ed67
